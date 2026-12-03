@@ -1,0 +1,16 @@
+dataset,tid,path,model,original_tokens,replacement_tokens
+bugs,T-67e674,task.json,gemini-3.5-flash-lite,303,20
+citations,T-6aebce,task.json,gemini-3.5-flash-lite,254,20
+configs,T-1344eb,config/prod-apac.yaml,gemini-3.5-flash-lite,790,653
+hosts,T-25de18,inventory/cache-05.txt,gemini-3.5-flash-lite,1447,1109
+hosts,T-9ad237,inventory/worker-04.txt,gemini-3.5-flash-lite,1483,1117
+hosts,T-f79c5b,inventory/cache-02.txt,gemini-3.5-flash-lite,1444,1109
+revisions,T-5e8199,policy/v02.md,gemini-3.5-flash-lite,594,367
+revisions,T-64658e,policy/v02.md,gemini-3.5-flash-lite,594,367
+revisions,T-73df3b,policy/v04.md,gemini-3.5-flash-lite,614,333
+revisions,T-e44ab3,policy/v03.md,gemini-3.5-flash-lite,564,410
+tickets,T-53f313,task.json,gemini-3.5-flash-lite,192,20
+bugs,T-8d0531,INSTRUCTIONS.md,gemini-3.5-flash-lite,2656,22
+bugs,T-986f57,task.json,gemini-3.5-flash-lite,326,20
+hosts,T-cfd279,inventory/worker-02.txt,gemini-3.5-flash-lite,1481,1117
+revisions,T-73df3b,policy/v08.md,gemini-3.5-flash-lite,588,347
