@@ -51,3 +51,5 @@ The target is the first five tasks in each dataset ordered by sequence and task 
 ## Output
 
 Completed rows are stored under the output directory as `<mode>/<dataset>/<tid>.json`. Verifier failures count as completed evaluations. Interrupted attempts have separate timestamped error files. For the four-way comparison, match on dataset and task ID and count completed rows once. Record interrupted request costs separately. The completed rows include verifier outcomes, input tokens, model and tool requests, elapsed time, recorded quota waits and reuse overhead where applicable.
+
+The [report source](comp580_a2_final.tex) gives the experimental results and reproduction commands. The [analysis directory](analysis/README.md) contains the scripts and saved measurements.
